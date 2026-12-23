@@ -4,6 +4,8 @@ body {
     box-sizing: border-box;
     font-family: 'Courier New', Courier, monospace;
     background-color: green;
+    width: 100%;
+    height: 100%;
 }
 
 .title {
@@ -14,7 +16,7 @@ body {
 }
 
 .recipes-list {
-    background-color: white;
+    background-color: lightgreen;
     width: auto;
     height: auto;
     width: 50%;
@@ -23,4 +25,46 @@ body {
     font-size: 23px;
     border: 2px solid black;
     text-align: center;
+}
+
+.title-img {
+    width: 100%;
+    text-align: center;
+}
+
+.title-img h1 {
+    display: inline-block;
+    width: 50%;
+}
+
+.title-img img {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+    margin-bottom: -15px;
+}
+
+.home-link {
+    font-size: 25px;
+    margin: 10px 10px;
+}
+
+.secondary-title {
+    text-decoration: underline;
+}
+
+.main-content {
+    padding: 10px;
+    background-color: lightgreen;
+
+}
+
+.show-recipe-img-section {
+    margin-top: 20px;
+}
+
+.show-recipe-img-section img {
+    display: block;
+    margin: 0 auto;
 }
