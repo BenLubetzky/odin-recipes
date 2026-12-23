@@ -1,0 +1,26 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: green;
+}
+
+.title {
+    font-size: 60px;
+    text-align: center;
+    text-decoration: underline;
+    margin: 20px;
+}
+
+.recipes-list {
+    background-color: white;
+    width: auto;
+    height: auto;
+    width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    font-size: 23px;
+    border: 2px solid black;
+    text-align: center;
+}
